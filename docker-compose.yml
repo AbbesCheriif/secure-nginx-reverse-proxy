@@ -28,7 +28,7 @@ services:
       - no-new-privileges:true
       - seccomp:./docker/seccomp-nginx.json
     healthcheck:
-      test: ["CMD", "wget", "-qO-", "http://localhost/healthz"]
+      test: ["CMD", "wget", "-qO-", "--no-check-certificate", "https://localhost/healthz"]
       interval: 30s
       timeout: 5s
       retries: 3
