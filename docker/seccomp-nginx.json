@@ -13,7 +13,7 @@
         "fchdir", "fchmod", "fchown", "fcntl", "fdatasync", "fgetxattr",
         "flistxattr", "flock", "fork", "fsetxattr", "fstat", "fstatfs",
         "fsync", "ftruncate", "futex", "getcwd", "getdents", "getdents64",
-        "getegid", "geteuid", "getgid", "getpeername", "getpgid", "getpgrp",
+        "getegid", "geteuid", "getgid", "getgroups", "getpeername", "getpgid", "getpgrp",
         "getpid", "getppid", "getrandom", "getrlimit", "getsockname",
         "getsockopt", "gettid", "gettimeofday", "getuid", "getxattr",
         "ioctl", "io_setup", "io_destroy", "io_getevents", "io_submit",
