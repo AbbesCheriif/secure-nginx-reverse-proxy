@@ -25,7 +25,13 @@ services:
     cap_add:
       - NET_BIND_SERVICE
     security_opt:
+      - no-new-privileges:true
       - seccomp:./docker/seccomp-nginx.json
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
     tmpfs:
       - /var/cache/nginx:mode=1777
       - /var/run:mode=1777
